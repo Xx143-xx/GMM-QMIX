@@ -1,0 +1,410 @@
+{
+  "5": [
+    {
+      "fleet_size": 5,
+      "training_time": 0.011499166488647461,
+      "mean_inference_time": 2.962808609008789,
+      "95th_latency": 2.0011425018310547,
+      "avg_cpu_usage": 5.422999999999999,
+      "memory_overhead": 121.94140625,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 5,
+      "training_time": 0.009002447128295898,
+      "mean_inference_time": 1.11344575881958,
+      "95th_latency": 2.000105381011963,
+      "avg_cpu_usage": 3.8199999999999994,
+      "memory_overhead": 0.296875,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 5,
+      "training_time": 0.009000062942504883,
+      "mean_inference_time": 1.1915946006774902,
+      "95th_latency": 2.000117301940918,
+      "avg_cpu_usage": 5.037000000000001,
+      "memory_overhead": 0.1875,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 5,
+      "training_time": 0.008660316467285156,
+      "mean_inference_time": 1.147470474243164,
+      "95th_latency": 1.9996285438537598,
+      "avg_cpu_usage": 5.3180000000000005,
+      "memory_overhead": 0.1875,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 5,
+      "training_time": 0.009003400802612305,
+      "mean_inference_time": 1.1165428161621094,
+      "95th_latency": 2.000570297241211,
+      "avg_cpu_usage": 5.167999999999999,
+      "memory_overhead": 0.015625,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 5,
+      "training_time": 0.008002042770385742,
+      "mean_inference_time": 1.127636432647705,
+      "95th_latency": 2.0003318786621094,
+      "avg_cpu_usage": 5.649000000000001,
+      "memory_overhead": 0.1875,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 5,
+      "training_time": 0.007999897003173828,
+      "mean_inference_time": 1.2228608131408691,
+      "95th_latency": 2.0015597343444824,
+      "avg_cpu_usage": 5.434,
+      "memory_overhead": 0.00390625,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 5,
+      "training_time": 0.008001327514648438,
+      "mean_inference_time": 1.095750331878662,
+      "95th_latency": 2.000093460083008,
+      "avg_cpu_usage": 5.972,
+      "memory_overhead": 0.0,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 5,
+      "training_time": 0.009005069732666016,
+      "mean_inference_time": 1.2604594230651855,
+      "95th_latency": 2.0003318786621094,
+      "avg_cpu_usage": 6.468000000000001,
+      "memory_overhead": 0.00390625,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 5,
+      "training_time": 0.010146617889404297,
+      "mean_inference_time": 1.1168265342712402,
+      "95th_latency": 1.9998550415039062,
+      "avg_cpu_usage": 5.1160000000000005,
+      "memory_overhead": 0.0,
+      "num_loading_points": 2,
+      "success": true
+    }
+  ],
+  "10": [
+    {
+      "fleet_size": 10,
+      "training_time": 0.37576937675476074,
+      "mean_inference_time": 2.4831414222717285,
+      "95th_latency": 5.000126361846924,
+      "avg_cpu_usage": 9.585999999999999,
+      "memory_overhead": 29.171875,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 10,
+      "training_time": 0.05678057670593262,
+      "mean_inference_time": 2.3775887489318848,
+      "95th_latency": 5.00030517578125,
+      "avg_cpu_usage": 8.525,
+      "memory_overhead": 1.89453125,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 10,
+      "training_time": 0.0559992790222168,
+      "mean_inference_time": 2.301621437072754,
+      "95th_latency": 4.000186920166016,
+      "avg_cpu_usage": 10.448,
+      "memory_overhead": 1.421875,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 10,
+      "training_time": 0.059539794921875,
+      "mean_inference_time": 2.443222999572754,
+      "95th_latency": 4.999876022338867,
+      "avg_cpu_usage": 7.852,
+      "memory_overhead": 0.328125,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 10,
+      "training_time": 0.04869651794433594,
+      "mean_inference_time": 2.4193453788757324,
+      "95th_latency": 4.999649524688721,
+      "avg_cpu_usage": 8.188999999999998,
+      "memory_overhead": 0.3046875,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 10,
+      "training_time": 0.04991650581359863,
+      "mean_inference_time": 5.4132080078125,
+      "95th_latency": 9.975528717041016,
+      "avg_cpu_usage": 36.479,
+      "memory_overhead": 1.5,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 10,
+      "training_time": 0.0978391170501709,
+      "mean_inference_time": 2.366330623626709,
+      "95th_latency": 5.046987533569336,
+      "avg_cpu_usage": 9.277000000000001,
+      "memory_overhead": 1.515625,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 10,
+      "training_time": 0.05751633644104004,
+      "mean_inference_time": 2.359802722930908,
+      "95th_latency": 4.05081510543823,
+      "avg_cpu_usage": 10.946999999999997,
+      "memory_overhead": 0.33984375,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 10,
+      "training_time": 0.06415867805480957,
+      "mean_inference_time": 2.2316646575927734,
+      "95th_latency": 3.999948501586914,
+      "avg_cpu_usage": 6.389000000000001,
+      "memory_overhead": 1.11328125,
+      "num_loading_points": 2,
+      "success": true
+    },
+    {
+      "fleet_size": 10,
+      "training_time": 0.06206393241882324,
+      "mean_inference_time": 2.160367965698242,
+      "95th_latency": 3.148841857910154,
+      "avg_cpu_usage": 8.165,
+      "memory_overhead": 0.375,
+      "num_loading_points": 2,
+      "success": true
+    }
+  ],
+  "15": [
+    {
+      "fleet_size": 15,
+      "training_time": 0.015653371810913086,
+      "mean_inference_time": 3.3363723754882812,
+      "95th_latency": 4.1747331619262695,
+      "avg_cpu_usage": 7.865,
+      "memory_overhead": 0.35546875,
+      "num_loading_points": 3,
+      "success": true
+    },
+    {
+      "fleet_size": 15,
+      "training_time": 0.016009092330932617,
+      "mean_inference_time": 3.3796072006225586,
+      "95th_latency": 4.015159606933594,
+      "avg_cpu_usage": 6.679000000000001,
+      "memory_overhead": 0.3671875,
+      "num_loading_points": 3,
+      "success": true
+    },
+    {
+      "fleet_size": 15,
+      "training_time": 0.016119718551635742,
+      "mean_inference_time": 3.3619093894958496,
+      "95th_latency": 4.128360748291016,
+      "avg_cpu_usage": 8.912,
+      "memory_overhead": 0.328125,
+      "num_loading_points": 3,
+      "success": true
+    },
+    {
+      "fleet_size": 15,
+      "training_time": 0.015431404113769531,
+      "mean_inference_time": 3.5435128211975098,
+      "95th_latency": 4.596352577209471,
+      "avg_cpu_usage": 10.021,
+      "memory_overhead": 0.359375,
+      "num_loading_points": 3,
+      "success": true
+    },
+    {
+      "fleet_size": 15,
+      "training_time": 0.0161588191986084,
+      "mean_inference_time": 3.5046887397766113,
+      "95th_latency": 5.113434791564941,
+      "avg_cpu_usage": 8.379000000000001,
+      "memory_overhead": 0.328125,
+      "num_loading_points": 3,
+      "success": true
+    },
+    {
+      "fleet_size": 15,
+      "training_time": 0.015311717987060547,
+      "mean_inference_time": 3.730618953704834,
+      "95th_latency": 5.117738246917725,
+      "avg_cpu_usage": 5.992999999999999,
+      "memory_overhead": 0.35546875,
+      "num_loading_points": 3,
+      "success": true
+    },
+    {
+      "fleet_size": 15,
+      "training_time": 0.017320871353149414,
+      "mean_inference_time": 3.7495827674865723,
+      "95th_latency": 4.200434684753418,
+      "avg_cpu_usage": 12.470999999999998,
+      "memory_overhead": 0.33203125,
+      "num_loading_points": 3,
+      "success": true
+    },
+    {
+      "fleet_size": 15,
+      "training_time": 0.016275644302368164,
+      "mean_inference_time": 3.5274505615234375,
+      "95th_latency": 4.145658016204834,
+      "avg_cpu_usage": 8.554,
+      "memory_overhead": 0.35546875,
+      "num_loading_points": 3,
+      "success": true
+    },
+    {
+      "fleet_size": 15,
+      "training_time": 0.017009735107421875,
+      "mean_inference_time": 3.4206247329711914,
+      "95th_latency": 4.135322570800781,
+      "avg_cpu_usage": 9.921,
+      "memory_overhead": 0.328125,
+      "num_loading_points": 3,
+      "success": true
+    },
+    {
+      "fleet_size": 15,
+      "training_time": 0.017595529556274414,
+      "mean_inference_time": 3.4473013877868652,
+      "95th_latency": 4.218709468841552,
+      "avg_cpu_usage": 7.480999999999999,
+      "memory_overhead": 0.35546875,
+      "num_loading_points": 3,
+      "success": true
+    }
+  ],
+  "20": [
+    {
+      "fleet_size": 20,
+      "training_time": 0.09542489051818848,
+      "mean_inference_time": 5.2108025550842285,
+      "95th_latency": 6.174051761627195,
+      "avg_cpu_usage": 9.986,
+      "memory_overhead": 1.21484375,
+      "num_loading_points": 4,
+      "success": true
+    },
+    {
+      "fleet_size": 20,
+      "training_time": 0.0919647216796875,
+      "mean_inference_time": 5.090267658233643,
+      "95th_latency": 6.125485897064208,
+      "avg_cpu_usage": 5.009,
+      "memory_overhead": 1.7734375,
+      "num_loading_points": 4,
+      "success": true
+    },
+    {
+      "fleet_size": 20,
+      "training_time": 0.09034895896911621,
+      "mean_inference_time": 5.071964263916016,
+      "95th_latency": 5.199265480041504,
+      "avg_cpu_usage": 12.58,
+      "memory_overhead": 0.2109375,
+      "num_loading_points": 4,
+      "success": true
+    },
+    {
+      "fleet_size": 20,
+      "training_time": 0.09019160270690918,
+      "mean_inference_time": 5.282707214355469,
+      "95th_latency": 7.123136520385742,
+      "avg_cpu_usage": 14.367,
+      "memory_overhead": 0.21484375,
+      "num_loading_points": 4,
+      "success": true
+    },
+    {
+      "fleet_size": 20,
+      "training_time": 0.08956027030944824,
+      "mean_inference_time": 5.330791473388672,
+      "95th_latency": 6.163001060485837,
+      "avg_cpu_usage": 11.464,
+      "memory_overhead": 0.19921875,
+      "num_loading_points": 4,
+      "success": true
+    },
+    {
+      "fleet_size": 20,
+      "training_time": 0.08480477333068848,
+      "mean_inference_time": 5.890152454376221,
+      "95th_latency": 9.01719331741333,
+      "avg_cpu_usage": 10.085,
+      "memory_overhead": 0.22265625,
+      "num_loading_points": 4,
+      "success": true
+    },
+    {
+      "fleet_size": 20,
+      "training_time": 0.09927105903625488,
+      "mean_inference_time": 5.155782699584961,
+      "95th_latency": 6.020104885101318,
+      "avg_cpu_usage": 14.26,
+      "memory_overhead": 0.203125,
+      "num_loading_points": 4,
+      "success": true
+    },
+    {
+      "fleet_size": 20,
+      "training_time": 0.09579586982727051,
+      "mean_inference_time": 5.333113670349121,
+      "95th_latency": 8.003091812133789,
+      "avg_cpu_usage": 13.389000000000001,
+      "memory_overhead": 0.2265625,
+      "num_loading_points": 4,
+      "success": true
+    },
+    {
+      "fleet_size": 20,
+      "training_time": 0.09578514099121094,
+      "mean_inference_time": 5.465209484100342,
+      "95th_latency": 8.045470714569092,
+      "avg_cpu_usage": 14.232000000000003,
+      "memory_overhead": 0.19921875,
+      "num_loading_points": 4,
+      "success": true
+    },
+    {
+      "fleet_size": 20,
+      "training_time": 0.09783291816711426,
+      "mean_inference_time": 5.597286224365234,
+      "95th_latency": 8.133459091186522,
+      "avg_cpu_usage": 11.756000000000002,
+      "memory_overhead": 0.2109375,
+      "num_loading_points": 4,
+      "success": true
+    }
+  ]
+}

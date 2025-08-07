@@ -1,0 +1,22 @@
+[
+  {
+    "fleet_size": 10,
+    "training_time": 0.1468040943145752,
+    "mean_inference_time": 3.2314586639404297,
+    "95th_latency": 4.107666015624998,
+    "avg_cpu_usage": 28.337999999999997,
+    "memory_overhead": 137.84765625,
+    "num_loading_points": 2,
+    "num_unloading_points": 2
+  },
+  {
+    "fleet_size": 20,
+    "training_time": 0.054666996002197266,
+    "mean_inference_time": 7.241511344909668,
+    "95th_latency": 10.971915721893309,
+    "avg_cpu_usage": 28.256,
+    "memory_overhead": 5.953125,
+    "num_loading_points": 4,
+    "num_unloading_points": 4
+  }
+]
